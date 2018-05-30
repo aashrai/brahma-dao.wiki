@@ -27,6 +27,7 @@ public class BrahmaEntity {
 # Default annotation
 Brahma dao also provides with an annotation ```@Default``` which saves a default value for a field and the default is used while persisting in database when that particular field is null.
 ## Example 
+Here's a entity class with ```@Default``` annotation.
 ```java
 package com.example;
 import com.brahma.dao.annotations.GenerateDao;
