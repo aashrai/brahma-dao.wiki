@@ -3,15 +3,6 @@ There are search variations that can be generated using ```@GenerateDao``` annot
 ## Example
 Entity class with ```supportSearchVariations``` as ```true``` looks like this-
 ```java 
-package com.example;
-import com.brahma.dao.annotations.GenerateDao;
-import javax.persistence.Entity;
-import javax.persistence.GeneratedValue;
-import javax.persistence.GenerationType;
-import javax.persistence.Id;
-import com.brahma.dao.annotations.Default;
-import com.brahma.testclass.TestEnum;
-
 @GenerateDao(supportSearchVariations = true)
 @Entity
 public class BrahmaEntity {
@@ -30,26 +21,6 @@ public class BrahmaEntity {
 ```
 ### Generated Code 
 ```java
-
-package com.example;
-
-import com.brahma.dao.meta.SearchMeta;
-import com.brahma.dao.meta.SortType;
-import com.brahma.testclass.TestEnum;
-import io.dropwizard.hibernate.AbstractDAO;
-import java.lang.Integer;
-import java.lang.String;
-import java.util.ArrayList;
-import java.util.List;
-import javax.persistence.criteria.CriteriaBuilder;
-import javax.persistence.criteria.CriteriaQuery;
-import javax.persistence.criteria.Predicate;
-import javax.persistence.criteria.Root;
-import javax.ws.rs.ProcessingException;
-import org.hibernate.Session;
-import org.hibernate.SessionFactory;
-import org.hibernate.query.Query;
-
 public class Brahma_BrahmaEntityDao extends AbstractDAO<BrahmaEntity> {
 
   public Brahma_BrahmaEntityDao(SessionFactory sessionFactory) {
