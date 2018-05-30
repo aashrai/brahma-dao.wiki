@@ -8,4 +8,4 @@ Annotation processing is a tool build in javac for scanning and processing annot
 * [Java Poet ](https://github.com/square/javapoet) Code generation library.
 * [Google Auto Service](https://github.com/google/auto/tree/master/service) Register annotation processor library.
 * [Compile Testing](https://github.com/google/compile-testing) Annotation Processor testing library.
-* [Dropwixard-Hibernate](https://www.dropwizard.io/0.7.1/docs/manual/hibernate.html)
+* [Dropwizard-Hibernate](https://www.dropwizard.io/0.7.1/docs/manual/hibernate.html) Provides annotations for validations.
