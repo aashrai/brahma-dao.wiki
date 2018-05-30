@@ -3,13 +3,6 @@ To generate dao classes, we need to use ```@GenerateDao``` annotation with entit
 # Example
 Here's a entity class for which a dao needs to be generated.
 ```java
-package com.example;
-import com.brahma.dao.annotations.GenerateDao;
-import javax.persistence.Entity;
-import javax.persistence.GeneratedValue;
-import javax.persistence.GenerationType;
-import javax.persistence.Id;
-
 @GenerateDao
 @Entity
 public class BrahmaEntity {
@@ -31,21 +24,6 @@ public class BrahmaEntity {
 
 ## Generated Code
 ```java
-package com.example.dao;
-
-import com.brahma.testclass.TestEnum;
-import io.dropwizard.hibernate.AbstractDAO;
-import java.lang.String;
-import java.util.ArrayList;
-import java.util.List;
-import javax.persistence.criteria.CriteriaBuilder;
-import javax.persistence.criteria.CriteriaQuery;
-import javax.persistence.criteria.Predicate;
-import javax.persistence.criteria.Root;
-import org.hibernate.Session;
-import org.hibernate.SessionFactory;
-import org.hibernate.query.Query;
-
 public class Brahma_BrahmaEntityDao extends AbstractDAO<BrahmaEntity> {
 
   public Brahma_BrahmaEntityDao(SessionFactory sessionFactory) {
