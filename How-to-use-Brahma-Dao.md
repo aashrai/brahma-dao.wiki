@@ -92,6 +92,6 @@ public class Brahma_BrahmaEntityDao extends AbstractDAO<BrahmaEntity> {
     }
 }
 ```
-# Generated Methods Description
-## createOrUpdate
-This method persists a object in the database
+## Generated Methods Description
+* createOrUpdate() - This method persists a object in the database. It creates/updates a row in the database.
+* getById() - It retrieves a row from the table of the particular entity with value of field with [@Id](https://docs.oracle.com/javaee/6/api/javax/persistence/Id.html) annotation.
