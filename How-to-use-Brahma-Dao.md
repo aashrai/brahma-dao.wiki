@@ -96,5 +96,5 @@ public class Brahma_BrahmaEntityDao extends AbstractDAO<BrahmaEntity> {
 * createOrUpdate() - It persists a object in the database. It creates/updates a row in the database.
 * getById() - Retrieves a row from the table of the particular entity with value of field with [@Id](https://docs.oracle.com/javaee/6/api/javax/persistence/Id.html) annotation.
 * getSearchQuery() - Retrieves a search Query for that particular entity class. This method can only be used by a subclass.
-*  search() - Retrieves a list of entity objects for the search query returned from getSearchQuery * method.
+*  search() - Retrieves a list of entity objects for the search query returned from getSearchQuery method.
 * searchUniqueResult() - Returns single instance that matches the query, or null if the query returns no results.
