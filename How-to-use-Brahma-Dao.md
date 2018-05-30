@@ -29,7 +29,7 @@ public class BrahmaEntity {
 }
 ```
 
-### Generated Code
+## Generated Code
 ```java
 package com.example.dao;
 
@@ -92,3 +92,6 @@ public class Brahma_BrahmaEntityDao extends AbstractDAO<BrahmaEntity> {
     }
 }
 ```
+# Generated Methods Description
+## createOrUpdate
+This method persists a object in the database
