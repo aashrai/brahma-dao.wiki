@@ -68,7 +68,7 @@ The createOrUpdate method looks like this now.
     return persist(brahmaEntity);
   }
 ```
-# How to use Default annotation for a generic enum
+## How to use Default annotation for a generic enum
 For a generic enum the user needs to indicate that the annotated field is a enum.Here's an example how to do it.The generic enum looks like this- 
 ```java 
 package com.brahma.testclass;
