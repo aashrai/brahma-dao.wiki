@@ -1,6 +1,6 @@
 ## Maven Dependency
 The maven dependency for Brahma Dao is :
-```pom
+```xml
 <dependency>
     <groupId>com.zefo.brahma</groupId>
     <artifactId>brahma-dao</artifactId>
