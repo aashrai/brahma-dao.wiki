@@ -9,13 +9,6 @@ The entity class with ```@GenerateDao```  must have [@Id](https://www.dropwizard
 ## Example
 Here's an example of a correct entity class with ```@Id``` and ```@Entity``` annotation.
 ```java
-package com.example;
-import com.brahma.dao.annotations.GenerateDao;
-import javax.persistence.Entity;
-import javax.persistence.GeneratedValue;
-import javax.persistence.GenerationType;
-import javax.persistence.Id;
-
 @GenerateDao
 @Entity
 public class BrahmaEntity {
@@ -29,15 +22,6 @@ Brahma dao also provides with an annotation ```@Default``` which saves a default
 ## Example 
 Here's a entity class with ```@Default``` annotation.
 ```java
-package com.example;
-import com.brahma.dao.annotations.GenerateDao;
-import javax.persistence.Entity;
-import javax.persistence.GeneratedValue;
-import javax.persistence.GenerationType;
-import javax.persistence.Id;
-import com.brahma.dao.annotations.Default;
-import com.brahma.testclass.TestEnum;
-
 @GenerateDao
 @Entity
 public class BrahmaEntity {
@@ -80,15 +64,6 @@ public enum TestEnum {
 
 Here's the entity class for which a dao needs to generated.The user needs to pass clazz value as [Enum](https://docs.oracle.com/javase/7/docs/api/java/lang/Enum.html) to indicate that the annotated field is a enum.
 ```java
-package com.example;
-import com.brahma.dao.annotations.GenerateDao;
-import javax.persistence.Entity;
-import javax.persistence.GeneratedValue;
-import javax.persistence.GenerationType;
-import javax.persistence.Id;
-import com.brahma.dao.annotations.Default;
-import com.brahma.testclass.TestEnum;
-
 @GenerateDao(supportSearchVariations = true)
 @Entity
 public class BrahmaEntity {
